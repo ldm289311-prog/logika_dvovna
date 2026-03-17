@@ -1,0 +1,130 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Hobo bd;
+}
+
+:root {
+    --primary-color: #3e2723;
+    --acent-color: #d7ccc8;
+    --text-color: #333;
+    --bg-color: #fafafa;
+}
+
+
+body {
+    font-family: Monospace;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 28px;
+    background-color: var(--primary-color);
+    color: var(--acent-color);
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--acent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--acent-color);
+}
+
+footer p{
+    text-align: center;
+    padding: 28px 0;
+    font-size: 26px;
+}
+
+.foto {
+    background-image: url(img/restaran.jpg);
+    background-size: cover;
+    height: 100vh;
+
+}
+
+.about {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.about h2 {
+    font-size: 24px;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    color: var(--primary-color);
+    font-size: 26px;
+}
+
+.about p {
+    font-size: 28px;
+}
+
+.abc {
+    font-weight: bolder;
+}
+
+nav a:hover {
+    transition: all 0.9s ease;
+    color: rgb(206, 134, 1);
+}
+
+
+.menu{
+    margin: 0;
+    background-image: url(https://img.goodfon.ru/wallpaper/nbig/c/90/kofe-bokal-fon.jpg);
+    background-size: cover;
+    height: 100vh;
+    font-family: Monospace;
+}
+
+.menu-img{
+    text-align: center;
+    margin-bottom: 50px;   
+}
+
+.menu-title{
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--primary-color);
+    font-size: 35px;
+}
+
+.menu-item{
+    font-size: 30px;
+    color: #fafafa;
+    font-family: monospace;
+}
+
+.menu-item_title{
+    margin: 15px;
+    color: var(--primary-color);
+    font-size: 46px;
+    color: rgb(206, 134, 134);
+    font-weight: 600;
+}
+
+.menu-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+ul{
+    list-style-type: circle;
+}
