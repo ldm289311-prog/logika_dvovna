@@ -14,7 +14,7 @@
 
 body {
     font-family: Monospace;
-    background-color: var(--bg-color);
+    background-color: rgb(245, 245, 245);
     color: var(--text-color);
 
 }
@@ -85,7 +85,8 @@ nav a:hover {
 
 
 .menu{
-    margin: 0;
+    
+    margin: 100px 0 0 0;
     background-image: url(https://img.goodfon.ru/wallpaper/nbig/c/90/kofe-bokal-fon.jpg);
     background-size: cover;
     height: 100vh;
@@ -112,10 +113,11 @@ nav a:hover {
 
 .menu-item_title{
     margin: 15px;
-    color: var(--primary-color);
-    font-size: 46px;
-    color: rgb(206, 134, 134);
-    font-weight: 600;
+    color: rgb(177, 163, 136);
+    border: 0px solid rgb(124, 95, 56);
+    border-radius: 10px;
+    font-size: 25px;
+    font-family: Monaco;
 }
 
 .menu-container{
@@ -127,4 +129,9 @@ nav a:hover {
 
 ul{
     list-style-type: circle;
+}
+
+.imege {
+ border-radius: 0 0 20px 20px;
+ overflow: hide;
 }
